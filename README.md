@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-blanc.svg">
+    <img src="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-couleur.svg" alt="Institut du Numérique Responsable" width="300">
+  </picture>
+</p>
+
+🇬🇧 [English version](README.en.md)
+
 # Charte du bénévole : Institut du Numérique Responsable
 
 Charte définissant les règles de contribution (bénévolat, adhésion, mission ponctuelle) à l'Institut du Numérique Responsable (INR) : rôles et engagements, propriété intellectuelle, données personnelles, usage responsable du numérique.
