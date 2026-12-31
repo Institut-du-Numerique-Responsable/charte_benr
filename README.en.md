@@ -24,5 +24,5 @@ Page published via GitHub Pages: https://institut-du-numerique-responsable.githu
 
 ## Licence
 
-Charter text published under [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+Charter text published under [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).
 Repository under the [CC0 1.0](LICENSE) licence unless otherwise stated.
